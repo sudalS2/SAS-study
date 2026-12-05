@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-05T06:11:04.486738Z",
+  "_captured_run_id": "r_34f17f450b634212923f15dea11d1739",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (5 lines)",
+    "NOTE: The data set WORK.ONE has 1 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

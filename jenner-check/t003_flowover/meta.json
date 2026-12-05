@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_flowover",
+  "source_file": "Code.sas",
+  "source_blob_sha": "3c8b86ebf7f9b0e53498780b3734ab860a018312",
+  "source_commit": "ed1b60a1975c7e9d4083d240bd63c146145fddcb",
+  "notes": "Example 1-4 (flowover) lines 84-94 of Code.sas, copied verbatim; runs as written, no data or path edits."
+}
